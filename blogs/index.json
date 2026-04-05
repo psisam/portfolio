@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "why-kathmandu-inspires-my-best-work",
+    "title": "Why Kathmandu Inspires My Best Work",
+    "date": "2025-10-26",
+    "tags": ["Design", "Lifestyle"],
+    "summary": "The chaos, the color, the culture — how this city fuels my creative process every single day.",
+    "featured": true
+  },
+  {
+    "slug": "design-is-a-conversation",
+    "title": "Design is a Conversation",
+    "date": "2025-10-20",
+    "tags": ["Storytelling", "Design"],
+    "summary": "How I approach every project as a dialogue between the brand and its audience.",
+    "featured": false
+  },
+  {
+    "slug": "the-art-of-creative-chaos",
+    "title": "The Art of Creative Chaos",
+    "date": "2025-10-12",
+    "tags": ["Process", "Design"],
+    "summary": "Embracing mess and uncertainty as part of the design process, not a hindrance to it.",
+    "featured": false
+  }
+]

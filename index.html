@@ -295,27 +295,19 @@
   <!-- BLOG -->
   <section id="blog" class="blog-section">
     <h2>From the Blog ✍️</h2>
-    <div class="blog-grid">
-      <div class="blog-card">
-        <div class="blog-tag">Design</div>
-        <h3>Why Kathmandu Inspires My Best Work</h3>
-        <p>The chaos, the color, the culture — how this city fuels my creative process every day.</p>
-        <a href="#" class="blog-read-more">Read more →</a>
-      </div>
-      <div class="blog-card">
-        <div class="blog-tag">Storytelling</div>
-        <h3>Design is a Conversation</h3>
-        <p>How I approach every project as a dialogue between the brand and its audience.</p>
-        <a href="#" class="blog-read-more">Read more →</a>
-      </div>
-      <div class="blog-card">
-        <div class="blog-tag">Process</div>
-        <h3>The Art of Creative Chaos</h3>
-        <p>Embracing mess and uncertainty as part of the design process, not a hindrance to it.</p>
-        <a href="#" class="blog-read-more">Read more →</a>
-      </div>
+    <div class="blog-grid" id="blog-grid">
+      <div class="blog-loading">Loading posts...</div>
     </div>
   </section>
+
+  <!-- BLOG MODAL -->
+  <div class="blog-modal" id="blog-modal">
+    <div class="blog-modal-backdrop" id="modal-backdrop"></div>
+    <div class="blog-modal-content">
+      <button class="blog-modal-close" id="modal-close">✕</button>
+      <div class="blog-modal-body" id="modal-body"></div>
+    </div>
+  </div>
 
   <!-- CONTACT -->
   <section id="contact" class="contact-section">
